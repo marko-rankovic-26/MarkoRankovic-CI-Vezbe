@@ -22,5 +22,17 @@ namespace Calculator
         {
             return a / b; // namerno bez provere nule
         }
+
+        public int Power(int b, int n)
+        {
+            int total = b;
+            // neki komentar
+            while (n > 1)
+            {
+                total *= b;
+                n--;
+            }
+            return total;
+        }
     }
 }

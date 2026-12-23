@@ -34,4 +34,11 @@ public class CalculatorServiceTests
             _calculator.Divide(10, 0));
        
     }
+
+    [Fact]
+    public void Power_Of_Number_Correct_Value()
+    {
+        var result = _calculator.Power(2, 8);
+        Assert.Equal(256, result);
+    }
 }
