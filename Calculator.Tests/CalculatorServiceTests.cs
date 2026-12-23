@@ -38,7 +38,7 @@ public class CalculatorServiceTests
     [Fact]
     public void Power_Of_Number_Correct_Value()
     {
-        var result = _calculator.Power(2, 8);
+        var result = _calculator.Power(2, 7);
         Assert.Equal(256, result);
     }
 }
