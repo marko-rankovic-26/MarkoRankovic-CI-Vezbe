@@ -1,4 +1,4 @@
-name: CI (.NET)
+name: Calculator App Automation Workflow
 
 on:
   push:
@@ -13,6 +13,7 @@ permissions:
 jobs:
   build_and_test:
    runs-on: ubuntu-latest
+   name: Test and Build Job
    steps:
      - name: checkout
        uses: actions/checkout@v6
