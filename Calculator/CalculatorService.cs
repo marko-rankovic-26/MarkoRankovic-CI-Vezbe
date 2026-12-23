@@ -34,5 +34,18 @@ namespace Calculator
             }
             return total;
         }
+
+        public int Factorial(int n)
+        {
+            if (n > 12)
+                throw new OverflowException();
+            int total = 1;
+            while (n > 0)
+            {
+                total *= n;
+                n--;
+            }
+            return total;
+        }
     }
 }
