@@ -41,4 +41,11 @@ public class CalculatorServiceTests
         var result = _calculator.Power(2, 8);
         Assert.Equal(256, result);
     }
+
+    [Fact]
+    public void Factorial_Gives_Correct_Value()
+    {
+        var result = _calculator.Factorial(4);
+        Assert.Equal(24, result);
+    }
 }
